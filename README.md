@@ -242,14 +242,3 @@ To test OTP delivery, move the created shipment through:
 `Pending -> Picked Up -> In Transit -> Out for Delivery`
 
 Then run Request Delivery OTP and Confirm Delivery OTP.
-
-## Deploy to Render
-
-1. Push the project to GitHub.
-2. In Render, create a new **Web Service** and connect the repository.
-3. Use build command `npm install`.
-4. Use start command `npm start`.
-5. Add environment variables: `MONGO_URI`, `JWT_SECRET`, `JWT_EXPIRES_IN=7d`, `NODE_ENV=production`, `OTP_EXPIRES_MINUTES=10`, and `OTP_MAX_ATTEMPTS=5`.
-6. Use MongoDB Atlas and allow Render network access, or configure Atlas IP access as required.
-7. Deploy and verify `https://<service-name>.onrender.com/health`.
-"# logistics-backend-" 
